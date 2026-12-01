@@ -1,0 +1,331 @@
+{
+  "appName": "PetMediLink",
+  "owner": {
+    "id": "usr_01",
+    "name": "มณฑิตา",
+    "role": "เจ้าของหลัก"
+  },
+  "householdMembers": [
+    { "id": "usr_01", "name": "มณฑิตา (คุณ)", "relation": "เจ้าของหลัก", "initials": "ม", "active": true },
+    { "id": "usr_02", "name": "คุณแม่", "relation": "ผู้ดูแลร่วม", "initials": "แ", "active": true },
+    { "id": "usr_03", "name": "พี่ชาย", "relation": "ผู้ดูแลร่วม", "initials": "พ", "active": false }
+  ],
+  "pets": [
+    {
+      "id": "pet_01",
+      "name": "ถุงเงิน",
+      "species": "สุนัข",
+      "breed": "Jack Russell Mix",
+      "gender": "เมีย",
+      "age": "1 ปี 4 เดือน",
+      "weight": "5.2 กก.",
+      "careType": "เลี้ยงในบ้าน (Indoor)",
+      "microchipId": "900118000482910",
+      "specialMark": "แต้มน้ำตาลรอบตาซ้าย ขนสั้นขาว-ดำ",
+      "allergies": ["Penicillin", "Amoxicillin"],
+      "chronicConditions": ["ผิวหนังแพ้ง่าย"],
+      "avatarColor": "#E8D5C4",
+      "photoUrl": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=600&q=80",
+      "primaryClinicId": "cli_01"
+    },
+    {
+      "id": "pet_02",
+      "name": "กะทิ",
+      "species": "แมว",
+      "breed": "Scottish Fold",
+      "gender": "ผู้",
+      "age": "2 ปี",
+      "weight": "4.1 กก.",
+      "careType": "เลี้ยงระบบปิด",
+      "microchipId": "900118000482911",
+      "specialMark": "หูพับ สีครีม-ขาว ตากลม",
+      "allergies": [],
+      "chronicConditions": [],
+      "avatarColor": "#DCE7E3",
+      "photoUrl": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=600&q=80",
+      "primaryClinicId": "cli_02"
+    },
+    {
+      "id": "pet_03",
+      "name": "โมจิ",
+      "species": "แมว",
+      "breed": "วิเชียรมาศ",
+      "gender": "เมีย",
+      "age": "8 เดือน",
+      "weight": "3.3 กก.",
+      "careType": "เลี้ยงระบบปิด",
+      "microchipId": "900118000482912",
+      "specialMark": "แต้มสีน้ำตาลเข้มที่หน้าและปลายเท้า",
+      "allergies": [],
+      "chronicConditions": [],
+      "avatarColor": "#E5E0EC",
+      "photoUrl": "https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=600&q=80",
+      "primaryClinicId": "cli_01"
+    }
+  ],
+  "dailyCareTasks": [
+    {
+      "id": "task_01",
+      "petId": "pet_01",
+      "title": "ป้อนยา Doxycycline 50mg (มื้อเช้า)",
+      "time": "08:30 น.",
+      "completed": true,
+      "completedBy": "คุณแม่",
+      "completedAt": "08:35 น."
+    },
+    {
+      "id": "task_02",
+      "petId": "pet_01",
+      "title": "ป้อนยา Doxycycline 50mg (มื้อเย็น)",
+      "time": "19:30 น.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": "task_03",
+      "petId": "pet_02",
+      "title": "หยอดยาป้องกันไรหู (หลังอาหารเย็น)",
+      "time": "20:00 น.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    }
+  ],
+  "reminders": [
+    {
+      "id": "rem_01",
+      "petId": "pet_01",
+      "type": "vaccine",
+      "title": "ป้องกันเห็บหมัด (Simparica Trio)",
+      "status": "เกินกำหนด",
+      "statusTone": "danger",
+      "date": "28 พ.ย. 2569",
+      "clinicName": "คลินิกสัตว์แฮปปี้เพ็ท"
+    },
+    {
+      "id": "rem_02",
+      "petId": "pet_01",
+      "type": "appointment",
+      "title": "นัดตรวจติดตามอาการ & ฉีดพิษสุนัขบ้า",
+      "status": "นัดแล้ว",
+      "statusTone": "info",
+      "date": "4 ธ.ค. 2569 · 10:30 น.",
+      "clinicName": "รพ.สัตว์เกษตรศาสตร์"
+    },
+    {
+      "id": "rem_03",
+      "petId": "pet_02",
+      "type": "vaccine",
+      "title": "วัคซีนรวมแมว (FVRCP) กระตุ้นรายปี",
+      "status": "ใกล้ถึงกำหนด",
+      "statusTone": "warning",
+      "date": "12 ธ.ค. 2569",
+      "clinicName": "รพ.สัตว์ทองหล่อ"
+    }
+  ],
+  "clinics": [
+    {
+      "id": "cli_01",
+      "name": "คลินิกสัตว์แฮปปี้เพ็ท",
+      "branch": "สาขานครปฐม",
+      "phone": "034-211-889",
+      "mcpEnabled": true
+    },
+    {
+      "id": "cli_02",
+      "name": "รพ.สัตว์เกษตรศาสตร์",
+      "branch": "บางเขน (ส่งต่อเฉพาะทาง)",
+      "phone": "02-797-1900",
+      "mcpEnabled": true
+    }
+  ],
+  "vaccines": {
+    "pet_01": {
+      "alert": "สัตว์เลี้ยงอายุเกิน 4 เดือน ควรได้รับวัคซีนรวมสุนัข (DHPPiL) และพิษสุนัขบ้าครบตามโปรแกรม",
+      "items": [
+        {
+          "id": "vac_01",
+          "name": "DHPPiL (วัคซีนรวมสุนัข)",
+          "required": true,
+          "subtitle": "ไข้หัดสุนัข, ลำไส้อักเสบ, ตับอักเสบ, ฉี่หนู",
+          "doses": [
+            { "label": "เข็มที่ 1 (1st dose)", "status": "done", "vaccinationDate": "10 ส.ค. 2568", "appointmentDate": "10 ส.ค. 2568", "clinic": "คลินิกสัตว์แฮปปี้เพ็ท" },
+            { "label": "เข็มที่ 2 (2nd dose)", "status": "done", "vaccinationDate": "7 ก.ย. 2568", "appointmentDate": "7 ก.ย. 2568", "clinic": "คลินิกสัตว์แฮปปี้เพ็ท" },
+            { "label": "เข็มที่ 3 (3rd dose)", "status": "done", "vaccinationDate": "5 ต.ค. 2568", "appointmentDate": "5 ต.ค. 2568", "clinic": "คลินิกสัตว์แฮปปี้เพ็ท" }
+          ],
+          "annual": [
+            { "label": "กระตุ้นรายปี (2569)", "status": "done", "vaccinationDate": "6 ต.ค. 2569", "appointmentDate": "6 ต.ค. 2569", "clinic": "รพ.สัตว์เกษตรศาสตร์" }
+          ]
+        },
+        {
+          "id": "vac_02",
+          "name": "Rabies (พิษสุนัขบ้า)",
+          "required": true,
+          "subtitle": "วัคซีนบังคับตามกฎหมาย",
+          "doses": [
+            { "label": "เข็มที่ 1 (1st dose)", "status": "done", "vaccinationDate": "5 ต.ค. 2568", "appointmentDate": "5 ต.ค. 2568", "clinic": "คลินิกสัตว์แฮปปี้เพ็ท" },
+            { "label": "เข็มที่ 2 (กระตุ้น)", "status": "scheduled", "vaccinationDate": null, "appointmentDate": "4 ธ.ค. 2569", "clinic": "รพ.สัตว์เกษตรศาสตร์" }
+          ],
+          "annual": [
+            { "label": "กระตุ้นรายปี (2570)", "status": "pending", "vaccinationDate": null, "appointmentDate": null, "clinic": null }
+          ]
+        }
+      ]
+    },
+    "pet_02": {
+      "alert": "แมวอายุเกิน 4 เดือน ควรได้รับวัคซีนรวมแมว (FVRCP) และลิวคีเมีย (FeLV) อย่างน้อย 2 เข็ม",
+      "items": [
+        {
+          "id": "vac_03",
+          "name": "FVRCP (วัคซีนรวมแมว)",
+          "required": true,
+          "subtitle": "ไข้หัดแมว, หวัดแมว, ช่องปากอักเสบ",
+          "doses": [
+            { "label": "เข็มที่ 1 (1st dose)", "status": "done", "vaccinationDate": "15 ม.ค. 2568", "appointmentDate": "15 ม.ค. 2568", "clinic": "รพ.สัตว์เกษตรศาสตร์" },
+            { "label": "เข็มที่ 2 (2nd dose)", "status": "done", "vaccinationDate": "12 ก.พ. 2568", "appointmentDate": "12 ก.พ. 2568", "clinic": "รพ.สัตว์เกษตรศาสตร์" }
+          ],
+          "annual": [
+            { "label": "กระตุ้นรายปี (2569)", "status": "scheduled", "vaccinationDate": null, "appointmentDate": "12 ธ.ค. 2569", "clinic": "รพ.สัตว์ทองหล่อ" }
+          ]
+        }
+      ]
+    },
+    "pet_03": {
+      "alert": "ลูกแมวอายุ 8 เดือน ตรวจสอบรอบวัคซีนกระตุ้นเข็มถัดไป",
+      "items": [
+        {
+          "id": "vac_04",
+          "name": "FVRCP (วัคซีนรวมแมว)",
+          "required": true,
+          "subtitle": "ไข้หัดแมว, หวัดแมว",
+          "doses": [
+            { "label": "เข็มที่ 1 (1st dose)", "status": "done", "vaccinationDate": "20 มิ.ย. 2569", "appointmentDate": "20 มิ.ย. 2569", "clinic": "คลินิกสัตว์แฮปปี้เพ็ท" },
+            { "label": "เข็มที่ 2 (2nd dose)", "status": "done", "vaccinationDate": "18 ก.ค. 2569", "appointmentDate": "18 ก.ค. 2569", "clinic": "คลินิกสัตว์แฮปปี้เพ็ท" }
+          ],
+          "annual": []
+        }
+      ]
+    }
+  },
+  "medicalRecords": [
+    {
+      "id": "rec_01",
+      "petId": "pet_01",
+      "date": "29 พ.ย. 2569",
+      "clinic": "คลินิกสัตว์แฮปปี้เพ็ท",
+      "vet": "สพ.ญ. กมลชนก ใจดี",
+      "source": "AI OCR จากซองยา",
+      "ocrConfidence": 96,
+      "soap": {
+        "S": "ซึมเล็กน้อย มีไข้ต่ำ 39.6°C และเห็บเกาะบริเวณใบหู",
+        "O": "น้ำหนัก 5.2 กก., ตรวจเลือดพบเกล็ดเลือดต่ำเล็กน้อย (PLT 145K)",
+        "A": "สงสัยพยาธิเม็ดเลือดระยะเริ่มต้น (Ehrlichiosis)",
+        "P": "จ่ายยา Doxycycline 50mg นาน 14 วัน และนัดตรวจเลือดซ้ำ"
+      },
+      "medications": [
+        { "name": "Doxycycline", "dose": "50 mg", "instruction": "ครั้งละ 1/2 เม็ด เช้า-เย็น หลังอาหาร (ห้ามให้พร้อมนม)" },
+        { "name": "Vitamin B Complex", "dose": "1 เม็ด", "instruction": "วันละ 1 ครั้ง หลังอาหารเช้า" }
+      ],
+      "labelPreview": {
+        "header": "คลินิกสัตว์แฮปปี้เพ็ท · โทร 034-211-889",
+        "petName": "น้องถุงเงิน (คุณมณฑิตา)",
+        "drugLine": "Doxycycline 50 mg (จำนวน 14 เม็ด)",
+        "usageLine": "ป้อนครั้งละ 1/2 เม็ด วันละ 2 ครั้ง เช้า-เย็น หลังอาหาร"
+      }
+    },
+    {
+      "id": "rec_02",
+      "petId": "pet_01",
+      "date": "12 ต.ค. 2569",
+      "clinic": "รพ.สัตว์เกษตรศาสตร์",
+      "vet": "น.สพ. ธนภัทร ศรีสุข",
+      "source": "บันทึกจากคลินิก (MCP Sync)",
+      "ocrConfidence": 100,
+      "soap": {
+        "S": "มีผื่นแดงบริเวณใต้ท้อง คันและเลียเท้าบ่อย",
+        "O": "น้ำหนัก 5.1 กก., ผิวหนังอักเสบเฉพาะจุด ไม่พบไรขี้เรื้อน",
+        "A": "ภูมิแพ้ผิวหนัง (Atopic Dermatitis)",
+        "P": "อาบน้ำแชมพูยาฆ่าเชื้อสัปดาห์ละ 2 ครั้ง และเลี่ยงอาหารไก่"
+      },
+      "medications": [
+        { "name": "Chlorhexidine Shampoo", "dose": "2%", "instruction": "ฟอกทิ้งไว้ 10 นาที สัปดาห์ละ 2 ครั้ง" }
+      ],
+      "labelPreview": null
+    },
+    {
+      "id": "rec_03",
+      "petId": "pet_02",
+      "date": "18 พ.ย. 2569",
+      "clinic": "รพ.สัตว์เกษตรศาสตร์",
+      "vet": "น.สพ. ธนภัทร ศรีสุข",
+      "source": "AI OCR จากซองยา",
+      "ocrConfidence": 94,
+      "soap": {
+        "S": "เกาหูและสะบัดหัวบ่อย มีขี้หูสีดำ",
+        "O": "น้ำหนัก 4.1 กก., ส่องกล้องพบไรในหู (Otodectes cynotis)",
+        "A": "ช่องหูอักเสบจากไรในหู",
+        "P": "เช็ดทำความสะอาดหูและหยอดยาฆ่าไรหูต่อเนื่อง 14 วัน"
+      },
+      "medications": [
+        { "name": "Oridermyl Ear Ointment", "dose": "10 g", "instruction": "หยอดหูข้างละ 1 เม็ดถั่วเขียว วันละ 1 ครั้ง" }
+      ],
+      "labelPreview": {
+        "header": "รพ.สัตว์เกษตรศาสตร์ · บางเขน",
+        "petName": "น้องกะทิ (คุณมณฑิตา)",
+        "drugLine": "Oridermyl Ear Ointment",
+        "usageLine": "หยอดช่องหูวันละ 1 ครั้ง หลังทำความสะอาดหู"
+      }
+    }
+  ],
+  "ocrSamples": [
+    {
+      "id": "sample_01",
+      "title": "ซองยา Prednisolone 5mg (คลินิกสัตว์สุขใจ)",
+      "clinic": "คลินิกสัตว์สุขใจ",
+      "date": "1 ธ.ค. 2569",
+      "confidence": 95,
+      "drugName": "Prednisolone",
+      "dose": "5 mg",
+      "instruction": "ครั้งละ 1/2 เม็ด วันละ 1 ครั้ง หลังอาหารเช้า นาน 5 วัน",
+      "symptom": "ลดอาการอักเสบและคันผิวหนัง",
+      "rawText": "คลินิกสัตว์สุขใจ | ชื่อสัตว์: ถุงเงิน | Prednisolone 5mg | กินครั้งละ 0.5 เม็ด เช้า หลังอาหาร 5 วัน"
+    },
+    {
+      "id": "sample_02",
+      "title": "ซองยา Cepha-vet 250mg (รพ.สัตว์ทองหล่อ)",
+      "clinic": "รพ.สัตว์ทองหล่อ",
+      "date": "1 ธ.ค. 2569",
+      "confidence": 93,
+      "drugName": "Cephalexin (Cepha-vet)",
+      "dose": "250 mg",
+      "instruction": "ครั้งละ 1/2 เม็ด เช้า-เย็น หลังอาหาร ติดต่อกัน 7 วัน",
+      "symptom": "ยาปฏิชีวนะรักษาการติดเชื้อผิวหนัง",
+      "rawText": "Thonglor Pet Hospital | ถุงเงิน | Cephalexin 250mg | 1/2 tab BID pc x 7 days"
+    }
+  ],
+  "appointmentSamples": [
+    {
+      "id": "appt_01",
+      "title": "ใบนัดตรวจเลือดซ้ำ (คลินิกสัตว์แฮปปี้เพ็ท)",
+      "appointmentTitle": "นัดตรวจเลือดซ้ำ (ติดตามค่าเกล็ดเลือด)",
+      "date": "13 ธ.ค. 2569 · 10:00 น.",
+      "clinic": "คลินิกสัตว์แฮปปี้เพ็ท",
+      "vet": "สพ.ญ. กมลชนก ใจดี",
+      "note": "งดอาหารก่อนเจาะเลือด 6 ชั่วโมง",
+      "confidence": 97,
+      "rawText": "คลินิกสัตว์แฮปปี้เพ็ท | ใบนัดหมาย: น้องถุงเงิน | วันที่ 13 ธ.ค. 2569 เวลา 10:00 น. | ตรวจเลือดซ้ำ (งดอาหาร 6 ชม.)"
+    },
+    {
+      "id": "appt_02",
+      "title": "ใบนัดฉีดวัคซีนกระตุ้น (รพ.สัตว์เกษตรศาสตร์)",
+      "appointmentTitle": "นัดฉีดวัคซีนรวม + ตรวจสุขภาพประจำปี",
+      "date": "20 ธ.ค. 2569 · 14:30 น.",
+      "clinic": "รพ.สัตว์เกษตรศาสตร์",
+      "vet": "น.สพ. ธนภัทร ศรีสุข",
+      "note": "นำสมุดวัคซีนเดิมมาด้วย (หรือสแกน QR)",
+      "confidence": 96,
+      "rawText": "รพ.สัตว์เกษตรศาสตร์ | Appointment: 20/12/2569 14:30 | วัคซีนกระตุ้น + ตรวจสุขภาพ | อ.ธนภัทร"
+    }
+  ]
+}
